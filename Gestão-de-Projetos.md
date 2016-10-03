@@ -12,8 +12,9 @@
 
 ![Sprint 7 e 8](https://github.com/diegogavamonteiro/BancoDeRemedios/blob/master/Sprint%207%20e%208.png)
 
-Acesso em: https://tree.taiga.io/project/diegogavamonteiro-banco-de-remedios/backlog
 
 **3 BURN DOWN DOS SPRINTS**
 
 ![Burn Down dos Sprints - Banco de Remédios](https://github.com/diegogavamonteiro/BancoDeRemedios/blob/master/Burn%20Down%20dos%20Sprints.png)
+
+Acesso em: https://tree.taiga.io/project/diegogavamonteiro-banco-de-remedios/backlog
