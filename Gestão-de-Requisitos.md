@@ -29,7 +29,7 @@ RF011 – Eu como administrador do sistema, eu quero ter acesso ao histórico de
 
 **3 DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO**
 
-![Casos de Uso - Banco de Remédios](https://github.com/diegogavamonteiro/BancoDeRemedios/blob/master/TCC%20-%20Banco%20de%20Rem%C3%A9dios%20V2.png)
+![Casos de Uso - Banco de Remédios](https://github.com/diegogavamonteiro/BancoDeRemedios/blob/master/TCC%20-%20Banco%20de%20Rem%C3%A9dios%20UC%20V3.png)
 
 **4 RASTREABILIDADE DE REQUISITOS**
 
