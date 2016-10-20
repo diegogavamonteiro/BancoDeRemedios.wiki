@@ -1,1 +1,1 @@
-Welcome to the BancoDeRemedios wiki!
+Seja bem vindo ao Banco de Remédios Wiki!
